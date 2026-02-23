@@ -1,0 +1,14 @@
+package com.example.Event.Management.System.repository;
+
+import com.example.Event.Management.System.entity.Reservation;
+import org.springframework.data.jpa.repository.JpaRepository;
+
+import java.util.List;
+
+public interface ReservationRepository extends JpaRepository<Reservation, Long> {
+
+    List<Reservation> findByUserId(Long userId);
+
+    List<Reservation> findByEventId(Long eventId);
+}
+
